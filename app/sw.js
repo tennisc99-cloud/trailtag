@@ -1,6 +1,6 @@
 // Hält die App aktuell und startbar. Seiten und Einstellungen kommen immer zuerst frisch aus dem Netz,
 // der Zwischenspeicher springt nur ohne Verbindung ein. Daten der Bibliothek werden hier nie gespeichert.
-const V = 'trailtag-7f5d03deba', SHELL = ["./", "config.js", "datenschutz.html", "geist.woff2", "icons/icon.svg", "icons/icon-192.png", "icons/people-go-places.png", "manifest.webmanifest", "boot.js?v=7f5d03deba", "app.css?v=7f5d03deba", "supabase.js?v=7f5d03deba", "app.js?v=7f5d03deba", "privacy.css?v=7f5d03deba", "privacy.js?v=7f5d03deba"];
+const V = 'trailtag-09a1b0a19f', SHELL = ["./", "config.js", "datenschutz.html", "geist.woff2", "icons/icon.svg", "icons/icon-192.png", "icons/people-go-places.png", "manifest.webmanifest", "boot.js?v=09a1b0a19f", "app.css?v=09a1b0a19f", "supabase.js?v=09a1b0a19f", "app.js?v=09a1b0a19f", "privacy.css?v=09a1b0a19f", "privacy.js?v=09a1b0a19f"];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('trailtag-') && x !== V).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
