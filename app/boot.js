@@ -1,0 +1,1 @@
+if(window.UTM_CONFIG&&UTM_CONFIG.url&&UTM_CONFIG.key)document.documentElement.classList.add("gated")

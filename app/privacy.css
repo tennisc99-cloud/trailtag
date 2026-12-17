@@ -1,0 +1,6 @@
+
+@font-face{font-family:Geist;font-weight:100 900;font-display:swap;src:url(geist.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111713);--ink:light-dark(#1b241e,#eaf0eb);--soft:light-dark(#58635b,#a8b5ab);--line:light-dark(#dde2de,#39443c);--link:light-dark(#3f6849,#86b791);--miss:light-dark(#fdf1e7,#3a2a1b);--mt:light-dark(#8f4410,#f2b482)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:380 17px/1.65 Geist,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-ligatures:none}
+main{max-width:700px;margin:0 auto;padding:clamp(36px,7vw,80px) 22px 90px}h1{font-weight:330;font-size:clamp(34px,6vw,50px);line-height:1.06;letter-spacing:-.04em;margin:26px 0 12px;hyphens:manual}h2{font-weight:450;font-size:21px;letter-spacing:-.015em;margin:44px 0 8px}p,ul,address{margin:0 0 14px}ul{padding-left:20px}li{margin:5px 0}b{font-weight:480}address{font-style:normal}a{color:var(--link);text-underline-offset:3px}.s{color:var(--soft)}
+dl{margin:0}dt{font-weight:450;padding-top:14px;border-top:1px solid var(--line)}dd{margin:2px 0 14px;color:var(--soft)}.miss{background:var(--miss);color:var(--mt);border-radius:6px;padding:1px 7px}
